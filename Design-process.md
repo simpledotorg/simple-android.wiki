@@ -1,0 +1,4 @@
+- Create a design story for every epic
+- Update stories which are blocked on design
+- Create a WIP tag on Zeplin for screens that the design team has finished but needs feedback with dev. team.
+- Document everything on Zeplin — style of buttons in each state, validation errors, empty screens, etc.
