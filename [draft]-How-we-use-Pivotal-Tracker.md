@@ -1,4 +1,4 @@
 - How do Iterations and Backlog work?
-- Difference between Stories, Bugs, and Chores?
+- Difference between Feature, Bug, and Chore?
 - What is an Epic?
 - What is a Milestone?
