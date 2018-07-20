@@ -2,3 +2,4 @@
 - Difference between Feature, Bug, and Chore?
 - What is an Epic?
 - What is a Milestone?
+- What do the different card states mean? Start / Finish / Deliver / Accept/Reject?
