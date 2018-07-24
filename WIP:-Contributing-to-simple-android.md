@@ -1,0 +1,16 @@
+- Deployment
+- Dev contribution
+	- QA test account
+	- OTP deeplink
+	- Git process: 
+		- Short-lived branches
+		- Branch names prefixed by name initials
+		- Use uncommon email address as the git author
+		- Commit messages: If applied then this commit will __
+	- Pivotal workflow
+		- Finish: work is complete, pending PR
+		- Delivered: PR is up
+		- Accepted: tested, merged to master
+		- Deliver button should never be visible
+- stagingRelease should be a mirror of productionRelease
+- Translation process
