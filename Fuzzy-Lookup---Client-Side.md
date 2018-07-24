@@ -9,6 +9,10 @@ The following suggestions were put forward by the team as possible things we can
 2. Look for substrings in the patient name instead of the complete name
 3. Use Levenshtein Distance to surface results that may be lost due to spelling variations
 
+### TL;DR
+- Ignoring substrings, punctuation and substring search is relatively low effort and can be implemented together
+- Spelling variation correction is high effort, will add around 1.5 MB to the APK size, will require us to change some of our build processes but will give significantly better results and can be configured to do corrections for multiple languages
+
 ### Initial findings
 1. Ignoring spaces, punctuation and using substrings for search are relatively low effort and can be done quite quickly(will be termed as **Fuzzy Lookup** from now)
 2. Spelling variations fuzziness on the client side is feasible, but will require significant effort and planning
