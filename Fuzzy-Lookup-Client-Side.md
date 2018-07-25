@@ -44,7 +44,7 @@ Even after integrating `spellfix1`, we still have two options that we can use to
 ##### Spellfix virtual table
 We also have the option to create and maintain a separate table used for the sole purpose of spelling correction. This requires a bit more effort than just using the Edit Distance, but also gives us better results by using phonetic matching (Based on concepts from Soundex and Metaphone) on top of edit distance.
 
-Both the Edit Distance and Spellfix virtual table methods come with out of the box support for the Latin character set. We do have the capability to add edit distance costs for non-Latin languages, but it will have to be done on a per-language basis, and the effort involved in creating and maintaining these costs is unclear, as well as how well the spelling correction will work for indic languages. This might need to be researched separately.
+Both the Edit Distance and Spellfix virtual table methods come with out of the box support for English. We do have the capability to add edit distance costs for non-English languages, but it will have to be done on a per-language basis, and the effort involved in creating and maintaining these costs is unclear, as well as how well the spelling correction will work for indic languages. This might need to be researched separately.
 
 ## POC
 There is a proof-of-concept project [HERE](https://github.com/vinaysshenoy/SQLiteSpellfix) that uses Fuzzy Lookup, Levenshtein Distance and Spellfix to show the kind of fuzzy lookup that is possible (Latin characters only).
