@@ -15,16 +15,16 @@
 - This indicates that the story is "waiting for PR review" 
 
 ### Deliver
-- Click on "Deliver" when the PR is reviewed _and_ merged to staging
+- Click on "Deliver" when the PR is reviewed and merged to master, _and_ the Play Store "Staging" build reflects your changes
 
 ### Accept
-- Click on "Accept" if QA passed on the staging app
- - This indicates that the story is ready for production
+- Click on "Accept" if QA passed on the Staging app
+- This indicates that the story is ready for production
 
 ### Reject
-- Click on "Reject" if QA failed on the staging app 
+- Click on "Reject" if QA failed on the Staging app 
 - Explain why QA failed in the Activity section
-- This needs to be fixed and QA'd before it is ready to be pushed to prod
+- This needs to be fixed and QA'd before it is ready to be pushed to Staging again
 
 ### Restart
 - Story was "Reject"ed on QA
