@@ -12,5 +12,10 @@
 		- Delivered: PR is up
 		- Accepted: tested, merged to master
 		- Deliver button should never be visible
+	- Quality
+		- Code style
+		- Naming
+			- of XML IDs
+			- of Views in code
 - stagingRelease should be a mirror of productionRelease
 - Translation process
