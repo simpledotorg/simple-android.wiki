@@ -17,5 +17,5 @@
 		- Naming
 			- of XML IDs
 			- of Views in code
-- stagingRelease should be a mirror of productionRelease
+- `stagingRelease` should be a mirror of `productionRelease`
 - Translation process
