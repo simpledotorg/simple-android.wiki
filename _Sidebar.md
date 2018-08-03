@@ -5,3 +5,5 @@
 
 ## WIP drafts
 * [[Design process|WIP:-Design-process]]
+* [[ADR: Offline Registration|ADR:-Offline-registration]]
+
