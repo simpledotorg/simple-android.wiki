@@ -17,6 +17,7 @@
 		- Naming
 			- of XML IDs
 			- of Views in code
+		- If a text has to be shown in full caps, avoid hardcoding the casing in strings.xml. Use textAllCaps=true. Might also work better with all languages.
 	- Rx driven architecture 
 	        - Naming of UI change functions
 - `stagingRelease` should be a mirror of `productionRelease`
