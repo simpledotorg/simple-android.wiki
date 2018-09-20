@@ -1,10 +1,10 @@
 The style of an element on Zeplin can be found in the sidebar. 
 
-Glossary
+### Glossary
 - Style: style attributes for a UI element, like a text field.
 - Component: groups of UI elements, like Toolbar or TextInputLayout.
 
-Naming convention:
+### Naming convention
 
 All styles are prefixed with `Clinic.V2`.
 
