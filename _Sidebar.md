@@ -1,5 +1,8 @@
 # Wiki
 
+## Release changelog
+Find all the [release notes here](Changelog).
+
 ## Research spikes
 * [Client-side fuzzy lookup](https://github.com/simpledotorg/simple-android/wiki/Fuzzy-Lookup-Client-Side)
 
