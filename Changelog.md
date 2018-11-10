@@ -1,5 +1,9 @@
 ## [Upcoming] 21 November 2018
 
+## 1705-10Nov
+1. Patient searches with more than 1000 results caused a crash
+1. Month of a date were being ignored, when calculating fuzzy age bounds
+
 ## 1678-08Nov
 1. Patient entry UI was cleaned up; entering a colony is now mandatory.
 1. Visual updates to the patient summary and home screen.
