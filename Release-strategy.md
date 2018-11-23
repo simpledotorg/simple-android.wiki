@@ -1,4 +1,3 @@
-
 ## Status
 Under discussion
 
@@ -22,4 +21,3 @@ Under discussion
 * Every commit on `master` must be release-ready 
 * New features, modifications, and refactors must sit behind a feature-flag till they’re ready to go “live” — this involves some engineering overhead
 * If a release window is missed, the feature/fix will have to wait for another week before it can go live.
-*  
