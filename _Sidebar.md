@@ -9,5 +9,5 @@ All [release notes](Changelog) are here.
 ## WIP drafts
 * [[Release strategy|Release strategy]]
 * [[Design process|WIP:-Design-process]]
-* [[ADR: Offline Registration|ADR:-Offline-registration]]
+
 
