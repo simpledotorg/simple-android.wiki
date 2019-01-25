@@ -1,3 +1,5 @@
+# CHANGELOG
+
 ## 2301-04Jan
 1. Age and date of birth fields removed from patient search screen 
 1. Improved patient search algorithm
