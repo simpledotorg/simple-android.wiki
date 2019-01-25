@@ -1,10 +1,10 @@
 # CHANGELOG
 
 ## 2301-04Jan
-1. Age and date of birth fields removed from patient search screen 
-1. Improved patient search algorithm
-1. Added new cancellation reasons for appointments 
-1. Updated the rules for identifying high-risk patients
+- Age and date of birth fields removed from patient search screen 
+- Improved patient search algorithm
+- Added new cancellation reasons for appointments 
+- Updated the rules for identifying high-risk patients
 
 ## 2204-26Dec
 1. Fix: medical history syncing broke for some users
