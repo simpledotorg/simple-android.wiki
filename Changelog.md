@@ -38,3 +38,17 @@
 1. Change age search to be more permissive for older patients.
 1. Sync frequency has been increased to once every fifteen minutes.
 1. Fix: Occasionally certain records did not get synced to the server.
+
+## 1462-16Oct
+1. Add a helpful message to the home screen
+1. Fix: calling a patient from the overdue list sometimes used an incorrect phone number 
+
+## 1420-11Oct
+1. Order facilities alphabetically in lists
+
+## 1377-09Oct
+1. Fix: crash on opening patient summary if there was a BP recorded more than 6 months ago
+
+## 1356-07Oct
+1. Fix: crash if multiple histories are present for the same patient 
+1. Fix: crash if empty systolic or diastolic blood pressure value is submitted 
