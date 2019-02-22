@@ -22,3 +22,4 @@
 	        - Naming of UI change functions
 - `stagingRelease` should be a mirror of `productionRelease`
 - Translation process
+- Use Kotlin default values (for function params) only when a param is optional and not for convenience. There's a difference between `optional` and `commonly used value for this param`.
